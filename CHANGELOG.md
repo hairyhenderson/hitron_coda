@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/hairyhenderson/hitron_coda/compare/v0.2.6...v0.2.7) (2026-12-19)
+
+
+### Bug Fixes
+
+* **gomod:** update module golang.org/x/text to v0.45.0 ([#135](https://github.com/hairyhenderson/hitron_coda/issues/135)) ([ab45120](https://github.com/hairyhenderson/hitron_coda/commit/ab45120c514b3d7b922aeb603684409e35d50d3b))
+
 ## [0.2.6](https://github.com/hairyhenderson/hitron_coda/compare/v0.2.5...v0.2.6) (2026-11-24)
 
 
